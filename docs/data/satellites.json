@@ -1566,15 +1566,6 @@
     "decay_date": null
   },
   {
-    "norad_id": 29494,
-    "name": "DIRECTV 9S",
-    "country_code": "US",
-    "object_type": "PAY",
-    "launch_site": "FRGUI",
-    "launch_date": "2006-10-13",
-    "decay_date": null
-  },
-  {
     "norad_id": 29495,
     "name": "OPTUS D1",
     "country_code": "AUS",
@@ -33066,15 +33057,6 @@
     "decay_date": null
   },
   {
-    "norad_id": 53509,
-    "name": "STARLINK-4402",
-    "country_code": "US",
-    "object_type": "PAY",
-    "launch_site": "AFWTR",
-    "launch_date": "2022-08-12",
-    "decay_date": null
-  },
-  {
     "norad_id": 53522,
     "name": "YAOGAN-35 04A",
     "country_code": "PRC",
@@ -34004,15 +33986,6 @@
   {
     "norad_id": 53664,
     "name": "STARLINK-4471",
-    "country_code": "US",
-    "object_type": "PAY",
-    "launch_site": "AFWTR",
-    "launch_date": "2022-08-31",
-    "decay_date": null
-  },
-  {
-    "norad_id": 53667,
-    "name": "STARLINK-4406",
     "country_code": "US",
     "object_type": "PAY",
     "launch_site": "AFWTR",
@@ -42644,6 +42617,15 @@
   {
     "norad_id": 55785,
     "name": "STARLINK-5818",
+    "country_code": "US",
+    "object_type": "PAY",
+    "launch_site": "AFWTR",
+    "launch_date": "2023-03-03",
+    "decay_date": null
+  },
+  {
+    "norad_id": 55786,
+    "name": "STARLINK-5823",
     "country_code": "US",
     "object_type": "PAY",
     "launch_site": "AFWTR",
@@ -135423,15 +135405,6 @@
     "decay_date": null
   },
   {
-    "norad_id": 69180,
-    "name": "SHENZHOU-23 (SZ-23)",
-    "country_code": "PRC",
-    "object_type": "PAY",
-    "launch_site": "JSC",
-    "launch_date": "2026-05-24",
-    "decay_date": null
-  },
-  {
     "norad_id": 69182,
     "name": "STARLINK-37380",
     "country_code": "US",
@@ -152322,6 +152295,51 @@
     "object_type": "PAY",
     "launch_site": "TAISC",
     "launch_date": "2026-11-27",
+    "decay_date": null
+  },
+  {
+    "norad_id": 101522,
+    "name": "2026-270A",
+    "country_code": "PRC",
+    "object_type": "PAY",
+    "launch_site": "TAISC",
+    "launch_date": "2026-11-29",
+    "decay_date": null
+  },
+  {
+    "norad_id": 101523,
+    "name": "2026-270B",
+    "country_code": "PRC",
+    "object_type": "PAY",
+    "launch_site": "TAISC",
+    "launch_date": "2026-11-29",
+    "decay_date": null
+  },
+  {
+    "norad_id": 101524,
+    "name": "2026-270C",
+    "country_code": "PRC",
+    "object_type": "PAY",
+    "launch_site": "TAISC",
+    "launch_date": "2026-11-29",
+    "decay_date": null
+  },
+  {
+    "norad_id": 101525,
+    "name": "2026-270D",
+    "country_code": "PRC",
+    "object_type": "PAY",
+    "launch_site": "TAISC",
+    "launch_date": "2026-11-29",
+    "decay_date": null
+  },
+  {
+    "norad_id": 101527,
+    "name": "CYGNUS NG-25",
+    "country_code": "US",
+    "object_type": "PAY",
+    "launch_site": "AFETR",
+    "launch_date": "2026-11-29",
     "decay_date": null
   }
 ]

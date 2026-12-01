@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T17:19:40Z",
+  "updated_at": "2026-12-01T10:18:08Z",
   "include_decayed_objects": false,
   "pretty_json": false,
   "datasets": {
@@ -17,25 +17,25 @@
     "other": {
       "label": "Other Objects",
       "file": "satellite_index_other.json",
-      "count": 15713
+      "count": 15718
     },
     "all": {
       "label": "ALL",
       "file": "satellite_index_full.json",
-      "count": 35672
+      "count": 35677
     }
   },
   "counts_by_object_type": {
     "DEBRIS": 12538,
-    "PAYLOAD": 20651,
-    "ROCKET BODY": 2437,
+    "PAYLOAD": 20655,
+    "ROCKET BODY": 2438,
     "UNKNOWN": 46
   },
   "counts_by_orbit_class": {
     "GEO": 1873,
     "GTO": 37,
     "HEO": 110,
-    "LEO": 29545,
+    "LEO": 29550,
     "MEO": 3493,
     "UNKNOWN": 614
   },
@@ -60,7 +60,7 @@
     "CA": 83,
     "CHBZ": 11,
     "CHLE": 4,
-    "CHN": 6259,
+    "CHN": 6264,
     "COL": 1,
     "CZCH": 3,
     "CZE": 4,
@@ -146,10 +146,10 @@
     "VTNM": 3
   },
   "source_counts": {
-    "catalog_metadata": 71472,
-    "metadata_only_added": 18643,
-    "decayed_metadata_skipped": 35800,
-    "with_history": 17029,
-    "without_history": 18643
+    "catalog_metadata": 71478,
+    "metadata_only_added": 18644,
+    "decayed_metadata_skipped": 35801,
+    "with_history": 17033,
+    "without_history": 18644
   }
 }
