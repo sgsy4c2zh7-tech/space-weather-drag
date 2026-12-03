@@ -20880,15 +20880,6 @@
     "decay_date": null
   },
   {
-    "norad_id": 49139,
-    "name": "STARLINK-3057",
-    "country_code": "US",
-    "object_type": "PAY",
-    "launch_site": "AFWTR",
-    "launch_date": "2021-09-14",
-    "decay_date": null
-  },
-  {
     "norad_id": 49141,
     "name": "STARLINK-3093",
     "country_code": "US",
@@ -33824,15 +33815,6 @@
   {
     "norad_id": 53638,
     "name": "STARLINK-4594",
-    "country_code": "US",
-    "object_type": "PAY",
-    "launch_site": "AFETR",
-    "launch_date": "2022-08-28",
-    "decay_date": null
-  },
-  {
-    "norad_id": 53639,
-    "name": "STARLINK-4422",
     "country_code": "US",
     "object_type": "PAY",
     "launch_site": "AFETR",
@@ -76304,15 +76286,6 @@
   {
     "norad_id": 61784,
     "name": "SAMSAT-IONOSPHERE (RS75S)",
-    "country_code": "CIS",
-    "object_type": "PAY",
-    "launch_site": "VOSTO",
-    "launch_date": "2024-11-04",
-    "decay_date": null
-  },
-  {
-    "norad_id": 61785,
-    "name": "RTU MIREA 1 (RS51S)",
     "country_code": "CIS",
     "object_type": "PAY",
     "launch_site": "VOSTO",
@@ -152313,6 +152286,33 @@
     "object_type": "PAY",
     "launch_site": "AFETR",
     "launch_date": "2026-11-29",
+    "decay_date": null
+  },
+  {
+    "norad_id": 101551,
+    "name": "TIANGANG-01 OBJECT A",
+    "country_code": "PRC",
+    "object_type": "PAY",
+    "launch_site": "SCSLA",
+    "launch_date": "2026-12-01",
+    "decay_date": null
+  },
+  {
+    "norad_id": 101552,
+    "name": "TIANGANG-01 OBJECT B",
+    "country_code": "PRC",
+    "object_type": "PAY",
+    "launch_site": "SCSLA",
+    "launch_date": "2026-12-01",
+    "decay_date": null
+  },
+  {
+    "norad_id": 101557,
+    "name": "HAIDIAN-1",
+    "country_code": "PRC",
+    "object_type": "PAY",
+    "launch_site": "JSC",
+    "launch_date": "2026-12-02",
     "decay_date": null
   }
 ]
