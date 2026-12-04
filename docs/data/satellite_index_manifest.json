@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T16:23:02Z",
+  "updated_at": "2026-12-04T11:13:22Z",
   "include_decayed_objects": false,
   "pretty_json": false,
   "datasets": {
@@ -17,18 +17,18 @@
     "other": {
       "label": "Other Objects",
       "file": "satellite_index_other.json",
-      "count": 15751
+      "count": 15754
     },
     "all": {
       "label": "ALL",
       "file": "satellite_index_full.json",
-      "count": 35703
+      "count": 35706
     }
   },
   "counts_by_object_type": {
-    "DEBRIS": 12535,
-    "PAY": 1,
-    "PAYLOAD": 20650,
+    "DEBRIS": 12534,
+    "PAY": 4,
+    "PAYLOAD": 20651,
     "ROCKET BODY": 2439,
     "UNKNOWN": 78
   },
@@ -36,7 +36,7 @@
     "GEO": 1873,
     "GTO": 37,
     "HEO": 110,
-    "LEO": 29574,
+    "LEO": 29577,
     "MEO": 3493,
     "UNKNOWN": 616
   },
@@ -61,7 +61,7 @@
     "CA": 83,
     "CHBZ": 11,
     "CHLE": 4,
-    "CHN": 6268,
+    "CHN": 6269,
     "COL": 1,
     "CZCH": 3,
     "CZE": 4,
@@ -117,7 +117,7 @@
     "RASC": 2,
     "ROM": 1,
     "RP": 2,
-    "RUS": 6583,
+    "RUS": 6582,
     "RWA": 7,
     "SAFR": 3,
     "SAUD": 16,
@@ -132,7 +132,7 @@
     "SVN": 3,
     "SWED": 15,
     "SWTZ": 7,
-    "TBD": 275,
+    "TBD": 278,
     "THAI": 11,
     "TMMC": 1,
     "TURK": 45,
@@ -147,10 +147,10 @@
     "VTNM": 3
   },
   "source_counts": {
-    "catalog_metadata": 71514,
-    "metadata_only_added": 18673,
-    "decayed_metadata_skipped": 35811,
-    "with_history": 17030,
-    "without_history": 18673
+    "catalog_metadata": 71518,
+    "metadata_only_added": 18672,
+    "decayed_metadata_skipped": 35812,
+    "with_history": 17034,
+    "without_history": 18672
   }
 }
