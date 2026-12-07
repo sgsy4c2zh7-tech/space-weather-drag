@@ -1,27 +1,12 @@
 {
-  "updated_at": "2026-12-07T03:03:05.788249Z",
+  "updated_at": "2026-12-07T17:30:54.360872Z",
   "source": "Launch Library 2 / The Space Devs",
-  "source_url": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=100&net__gte=2026-12-07T03%3A03%3A05.788249Z&net__lte=2026-12-21T03%3A03%3A05.788249Z&ordering=net",
+  "source_url": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=100&net__gte=2026-12-07T17%3A30%3A54.360872Z&net__lte=2026-12-21T17%3A30%3A54.360872Z&ordering=net",
   "window_days": 14,
-  "window_start": "2026-12-07T03:03:05.788249Z",
-  "window_end": "2026-12-21T03:03:05.788249Z",
+  "window_start": "2026-12-07T17:30:54.360872Z",
+  "window_end": "2026-12-21T17:30:54.360872Z",
   "count": 5,
   "launches": [
-    {
-      "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
-      "name": "Falcon 9 Block 5 | OneWeb 21",
-      "net": "2026-12-07T15:50:00Z",
-      "status": "Go for Launch",
-      "country_group": "US",
-      "provider": "SpaceX",
-      "mission": "OneWeb 21",
-      "mission_type": "Communications",
-      "pad": "Space Launch Complex 4E",
-      "location": "Vandenberg SFB, CA, USA",
-      "location_country_code": "USA",
-      "url": "https://ll.thespacedevs.com/2.2.0/launch/b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c/",
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20241020164113.jpeg"
-    },
     {
       "id": "269aaac7-1875-4fd8-88df-dadfdea16c50",
       "name": "Long March 4B | Unknown Payload",
@@ -36,21 +21,6 @@
       "location_country_code": "CHN",
       "url": "https://ll.thespacedevs.com/2.2.0/launch/269aaac7-1875-4fd8-88df-dadfdea16c50/",
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_4b_l_image_20251209044050.jpeg"
-    },
-    {
-      "id": "5ce59e3a-c343-430f-ae4e-e608ba536754",
-      "name": "Long March 12 | SatNet LEO Group TBD?",
-      "net": "2026-12-10T07:00:00Z",
-      "status": "To Be Confirmed",
-      "country_group": "CHN",
-      "provider": "China Aerospace Science and Technology Corporation",
-      "mission": "SatNet LEO Group TBD?",
-      "mission_type": "Communications",
-      "pad": "Commercial LC-2",
-      "location": "Wenchang Space Launch Site, People's Republic of China",
-      "location_country_code": "CHN",
-      "url": "https://ll.thespacedevs.com/2.2.0/launch/5ce59e3a-c343-430f-ae4e-e608ba536754/",
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cz-12_on_its_la_image_20241128132937.jpg"
     },
     {
       "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
@@ -68,6 +38,21 @@
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg"
     },
     {
+      "id": "4fa7ff46-0475-41a1-ab4b-3eeea7386f54",
+      "name": "Long March 4B | Unknown Payload",
+      "net": "2026-12-11T03:10:00Z",
+      "status": "Go for Launch",
+      "country_group": "CHN",
+      "provider": "China Aerospace Science and Technology Corporation",
+      "mission": "Unknown Payload",
+      "mission_type": "Unknown",
+      "pad": "Launch Complex 9",
+      "location": "Taiyuan Satellite Launch Center, People's Republic of China",
+      "location_country_code": "CHN",
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/4fa7ff46-0475-41a1-ab4b-3eeea7386f54/",
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_4b_l_image_20251209044050.jpeg"
+    },
+    {
       "id": "204d06d4-dc38-4551-9f8b-129db30504c5",
       "name": "Falcon 9 Block 5 | USSF-xxx (\"TH-4\")",
       "net": "2026-12-13T00:20:00Z",
@@ -81,6 +66,21 @@
       "location_country_code": "USA",
       "url": "https://ll.thespacedevs.com/2.2.0/launch/204d06d4-dc38-4551-9f8b-129db30504c5/",
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg"
+    },
+    {
+      "id": "5ce59e3a-c343-430f-ae4e-e608ba536754",
+      "name": "Long March 12 | SatNet LEO Group TBD?",
+      "net": "2026-12-14T07:25:00Z",
+      "status": "Go for Launch",
+      "country_group": "CHN",
+      "provider": "China Aerospace Science and Technology Corporation",
+      "mission": "SatNet LEO Group TBD?",
+      "mission_type": "Communications",
+      "pad": "Commercial LC-2",
+      "location": "Wenchang Space Launch Site, People's Republic of China",
+      "location_country_code": "CHN",
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/5ce59e3a-c343-430f-ae4e-e608ba536754/",
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cz-12_on_its_la_image_20241128132937.jpg"
     }
   ]
 }
