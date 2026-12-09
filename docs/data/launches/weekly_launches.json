@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-09T00:37:52.575788Z",
+  "updated_at": "2026-12-09T19:22:49.324873Z",
   "source": "Launch Library 2 / The Space Devs",
-  "source_url": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=100&net__gte=2026-12-09T00%3A37%3A52.575788Z&net__lte=2026-12-23T00%3A37%3A52.575788Z&ordering=net",
+  "source_url": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=100&net__gte=2026-12-09T19%3A22%3A49.324873Z&net__lte=2026-12-23T19%3A22%3A49.324873Z&ordering=net",
   "window_days": 14,
-  "window_start": "2026-12-09T00:37:52.575788Z",
-  "window_end": "2026-12-23T00:37:52.575788Z",
-  "count": 9,
+  "window_start": "2026-12-09T19:22:49.324873Z",
+  "window_end": "2026-12-23T19:22:49.324873Z",
+  "count": 12,
   "launches": [
     {
       "id": "269aaac7-1875-4fd8-88df-dadfdea16c50",
@@ -98,6 +98,21 @@
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cz-12_on_its_la_image_20241128132937.jpg"
     },
     {
+      "id": "04522dea-1450-48f5-bc9d-2d7f1e637f9b",
+      "name": "HASTE | Blizzard",
+      "net": "2026-12-14T17:30:00Z",
+      "status": "Go for Launch",
+      "country_group": "US",
+      "provider": "Rocket Lab",
+      "mission": "Blizzard",
+      "mission_type": "Government/Top Secret",
+      "pad": "Rocket Lab Launch Complex 2 (Launch Area 0 C)",
+      "location": "Wallops Flight Facility, Virginia, USA",
+      "location_country_code": "USA",
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/04522dea-1450-48f5-bc9d-2d7f1e637f9b/",
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg"
+    },
+    {
       "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
       "name": "Falcon 9 Block 5 | USSF-xxx (\"R-8\")",
       "net": "2026-12-16T02:35:00Z",
@@ -113,6 +128,21 @@
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg"
     },
     {
+      "id": "987c220c-0e1f-41ed-95b4-5980efa8e907",
+      "name": "Smart Dragon 3 | Unknown Payload",
+      "net": "2026-12-17T02:00:00Z",
+      "status": "To Be Confirmed",
+      "country_group": "CHN",
+      "provider": "China Rocket Co. Ltd.",
+      "mission": "Unknown Payload",
+      "mission_type": "Unknown",
+      "pad": "Rizhao offshore launch location",
+      "location": "Haiyang Oriental Spaceport",
+      "location_country_code": "CHN",
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/987c220c-0e1f-41ed-95b4-5980efa8e907/",
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/smart_dragon_3__image_20240925074606.jpg"
+    },
+    {
       "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
       "name": "Falcon 9 Block 5 | Starlink Group 15-21",
       "net": "2026-12-18T21:14:00Z",
@@ -126,6 +156,21 @@
       "location_country_code": "USA",
       "url": "https://ll.thespacedevs.com/2.2.0/launch/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/",
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png"
+    },
+    {
+      "id": "b6d8c3ba-e676-4366-b3fe-5769486a91ce",
+      "name": "Long March 8A | SatNet LEO Group TBD?",
+      "net": "2026-12-20T23:00:00Z",
+      "status": "To Be Confirmed",
+      "country_group": "CHN",
+      "provider": "China Aerospace Science and Technology Corporation",
+      "mission": "SatNet LEO Group TBD?",
+      "mission_type": "Communications",
+      "pad": "Commercial LC-1",
+      "location": "Wenchang Space Launch Site, People's Republic of China",
+      "location_country_code": "CHN",
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/b6d8c3ba-e676-4366-b3fe-5769486a91ce/",
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cz-8a_launch_2_image_20251206093107.jpeg"
     },
     {
       "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
