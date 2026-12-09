@@ -1,0 +1,36 @@
+name: SWIFT-OBS DATA UPDATE
+on:
+  workflow_dispatch:
+  workflow_run:
+    workflows: ["SPACE WEATHER DRAG DAILY"]
+    types: [completed]
+    branches: [main]
+permissions:
+  contents: write
+concurrency:
+  group: space-weather-drag-main
+  cancel-in-progress: false
+jobs:
+  build-observer:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Build GEO and LEO catalogs from latest cached GP
+        run: python scripts/build_observer_data.py
+      - name: Commit observer data only
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
+          git add docs/data/observer
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Update SWIFT-OBS active orbit catalogs'
+          git pull --rebase origin main
+          git push origin HEAD:main
