@@ -14,23 +14,53 @@ jobs:
   build-observer:
     if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v4
+      - name: Checkout only observer files (shallow partial clone)
+        uses: actions/checkout@v4
         with:
           ref: main
-          fetch-depth: 0
+          fetch-depth: 1
+          fetch-tags: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /scripts/build_observer_data.py
+            /docs/data/observer/
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Build GEO and LEO catalogs from latest cached GP
-        run: python scripts/build_observer_data.py
-      - name: Commit observer data only
+      - name: Fetch only the latest cached active GP snapshot
+        shell: bash
         run: |
+          set -euo pipefail
+          latest=$(git ls-tree -r --name-only HEAD -- docs/data/catalog/ | grep -E '^docs/data/catalog/active_gp_[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{4}Z\.json$' | LC_ALL=C sort | tail -n 1) || true
+          if [[ -z "$latest" ]]; then
+            echo '::error::No cached active GP snapshot found. Run SPACE WEATHER DRAG DAILY first.'
+            exit 1
+          fi
+          dir="$RUNNER_TEMP/observer-gp"
+          mkdir -p "$dir"
+          echo "Using $latest"
+          git show "HEAD:$latest" > "$dir/${latest##*/}"
+          test -s "$dir/${latest##*/}"
+          ls -lh "$dir/${latest##*/}"
+      - name: Build GEO and LEO catalogs from latest cached GP
+        run: python scripts/build_observer_data.py --catalog-dir "$RUNNER_TEMP/observer-gp"
+      - name: Commit observer data only
+        shell: bash
+        run: |
+          set -euo pipefail
           git config user.name 'github-actions[bot]'
           git config user.email 'github-actions[bot]@users.noreply.github.com'
-          git add docs/data/observer
-          if git diff --cached --quiet; then exit 0; fi
+          git add -- docs/data/observer/active_geo.json docs/data/observer/active_leo.json
+          if git diff --cached --quiet; then
+            echo 'Observer catalogs already up to date.'
+            exit 0
+          fi
           git commit -m 'Update SWIFT-OBS active orbit catalogs'
-          git pull --rebase origin main
-          git push origin HEAD:main
+          # Both scheduled workflows share a concurrency group. If a manual
+          # push changes main anyway, fail safely; rerun from the new HEAD.
+          if ! git push origin HEAD:main; then
+            echo '::error::Push failed. If main changed, rerun this workflow. No force push was attempted.'
+            exit 1
+          fi
