@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-10T10:08:18.767277Z",
+  "updated_at": "2026-12-11T07:02:40.864996Z",
   "source": "Launch Library 2 / The Space Devs",
-  "source_url": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=100&net__gte=2026-12-10T10%3A08%3A18.767277Z&net__lte=2026-12-24T10%3A08%3A18.767277Z&ordering=net",
+  "source_url": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=100&net__gte=2026-12-11T07%3A02%3A40.864996Z&net__lte=2026-12-25T07%3A02%3A40.864996Z&ordering=net",
   "window_days": 14,
-  "window_start": "2026-12-10T10:08:18.767277Z",
-  "window_end": "2026-12-24T10:08:18.767277Z",
-  "count": 12,
+  "window_start": "2026-12-11T07:02:40.864996Z",
+  "window_end": "2026-12-25T07:02:40.864996Z",
+  "count": 11,
   "launches": [
     {
       "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
       "name": "Falcon 9 Block 5 | NROL-53",
-      "net": "2026-12-10T14:00:00Z",
+      "net": "2026-12-11T14:00:00Z",
       "status": "Go for Launch",
       "country_group": "US",
       "provider": "SpaceX",
@@ -23,24 +23,9 @@
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg"
     },
     {
-      "id": "4fa7ff46-0475-41a1-ab4b-3eeea7386f54",
-      "name": "Long March 4B | Unknown Payload",
-      "net": "2026-12-11T03:10:00Z",
-      "status": "Go for Launch",
-      "country_group": "CHN",
-      "provider": "China Aerospace Science and Technology Corporation",
-      "mission": "Unknown Payload",
-      "mission_type": "Unknown",
-      "pad": "Launch Complex 9",
-      "location": "Taiyuan Satellite Launch Center, People's Republic of China",
-      "location_country_code": "CHN",
-      "url": "https://ll.thespacedevs.com/2.2.0/launch/4fa7ff46-0475-41a1-ab4b-3eeea7386f54/",
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_4b_l_image_20251209044050.jpeg"
-    },
-    {
       "id": "548df42c-ae26-4cc9-921a-f0042941911a",
       "name": "Electron | BlackSky Gen-3 6",
-      "net": "2026-12-11T13:15:00Z",
+      "net": "2026-12-12T12:45:00Z",
       "status": "Go for Launch",
       "country_group": "US",
       "provider": "Rocket Lab",
@@ -55,7 +40,7 @@
     {
       "id": "204d06d4-dc38-4551-9f8b-129db30504c5",
       "name": "Falcon 9 Block 5 | USSF-321",
-      "net": "2026-12-13T00:20:00Z",
+      "net": "2026-12-14T00:11:00Z",
       "status": "Go for Launch",
       "country_group": "US",
       "provider": "SpaceX",
@@ -98,9 +83,24 @@
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg"
     },
     {
+      "id": "987c220c-0e1f-41ed-95b4-5980efa8e907",
+      "name": "Kinetica 1 | Unknown Payload",
+      "net": "2026-12-15T03:15:00Z",
+      "status": "Go for Launch",
+      "country_group": "CHN",
+      "provider": "CAS Space",
+      "mission": "Unknown Payload",
+      "mission_type": "Unknown",
+      "pad": "Yellow Sea (launch location 6)",
+      "location": "Haiyang Oriental Spaceport",
+      "location_country_code": "CHN",
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/987c220c-0e1f-41ed-95b4-5980efa8e907/",
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/zhongke-1a_image_20220912002218.png"
+    },
+    {
       "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
       "name": "Falcon 9 Block 5 | USSF-xxx (\"R-8\")",
-      "net": "2026-12-16T02:35:00Z",
+      "net": "2026-12-17T02:21:00Z",
       "status": "To Be Confirmed",
       "country_group": "US",
       "provider": "SpaceX",
@@ -111,36 +111,6 @@
       "location_country_code": "USA",
       "url": "https://ll.thespacedevs.com/2.2.0/launch/05ffd064-8ad7-417e-a36c-905f046c602f/",
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg"
-    },
-    {
-      "id": "987c220c-0e1f-41ed-95b4-5980efa8e907",
-      "name": "Smart Dragon 3 | Unknown Payload",
-      "net": "2026-12-17T02:00:00Z",
-      "status": "To Be Confirmed",
-      "country_group": "CHN",
-      "provider": "China Rocket Co. Ltd.",
-      "mission": "Unknown Payload",
-      "mission_type": "Unknown",
-      "pad": "Rizhao offshore launch location",
-      "location": "Haiyang Oriental Spaceport",
-      "location_country_code": "CHN",
-      "url": "https://ll.thespacedevs.com/2.2.0/launch/987c220c-0e1f-41ed-95b4-5980efa8e907/",
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/smart_dragon_3__image_20240925074606.jpg"
-    },
-    {
-      "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
-      "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-      "net": "2026-12-18T21:14:00Z",
-      "status": "Go for Launch",
-      "country_group": "US",
-      "provider": "SpaceX",
-      "mission": "Starlink Group 15-21",
-      "mission_type": "Communications",
-      "pad": "Space Launch Complex 4E",
-      "location": "Vandenberg SFB, CA, USA",
-      "location_country_code": "USA",
-      "url": "https://ll.thespacedevs.com/2.2.0/launch/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/",
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png"
     },
     {
       "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
@@ -156,6 +126,21 @@
       "location_country_code": "USA",
       "url": "https://ll.thespacedevs.com/2.2.0/launch/9b9db235-8ffb-4569-b09b-0e852ad231a0/",
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg"
+    },
+    {
+      "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
+      "name": "Falcon 9 Block 5 | Starlink Group 15-21",
+      "net": "2026-12-19T16:35:00Z",
+      "status": "Go for Launch",
+      "country_group": "US",
+      "provider": "SpaceX",
+      "mission": "Starlink Group 15-21",
+      "mission_type": "Communications",
+      "pad": "Space Launch Complex 4E",
+      "location": "Vandenberg SFB, CA, USA",
+      "location_country_code": "USA",
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/",
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png"
     },
     {
       "id": "b6d8c3ba-e676-4366-b3fe-5769486a91ce",
@@ -175,7 +160,7 @@
     {
       "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
       "name": "Falcon 9 Block 5 | Starlink Group 15-19",
-      "net": "2026-12-21T20:30:00Z",
+      "net": "2026-12-22T20:16:00Z",
       "status": "Go for Launch",
       "country_group": "US",
       "provider": "SpaceX",
