@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T07:00:00Z",
+  "updated_at": "2026-12-16T22:11:02Z",
   "include_decayed_objects": false,
   "pretty_json": false,
   "datasets": {
@@ -12,30 +12,30 @@
       "label": "Non-GEO Payload",
       "file": "satellite_index_payload.json",
       "alias_file": "satellite_index_non_geo_payload.json",
-      "count": 18579
+      "count": 18585
     },
     "other": {
       "label": "Other Objects",
       "file": "satellite_index_other.json",
-      "count": 15815
+      "count": 15812
     },
     "all": {
       "label": "ALL",
       "file": "satellite_index_full.json",
-      "count": 35806
+      "count": 35809
     }
   },
   "counts_by_object_type": {
-    "DEBRIS": 12527,
-    "PAYLOAD": 20694,
-    "ROCKET BODY": 2444,
-    "UNKNOWN": 141
+    "DEBRIS": 12531,
+    "PAYLOAD": 20690,
+    "ROCKET BODY": 2445,
+    "UNKNOWN": 143
   },
   "counts_by_orbit_class": {
     "GEO": 1873,
     "GTO": 37,
     "HEO": 110,
-    "LEO": 29676,
+    "LEO": 29679,
     "MEO": 3494,
     "UNKNOWN": 616
   },
@@ -60,7 +60,7 @@
     "CA": 83,
     "CHBZ": 11,
     "CHLE": 4,
-    "CHN": 6276,
+    "CHN": 6279,
     "COL": 1,
     "CZCH": 3,
     "CZE": 4,
@@ -76,7 +76,7 @@
     "FIN": 33,
     "FR": 648,
     "FRIT": 2,
-    "GER": 106,
+    "GER": 107,
     "GLOB": 85,
     "GREC": 22,
     "HRV": 1,
@@ -90,7 +90,7 @@
     "IT": 104,
     "ITSO": 141,
     "JOR": 1,
-    "JPN": 336,
+    "JPN": 335,
     "KAZ": 6,
     "KWT": 1,
     "LAOS": 1,
@@ -131,7 +131,7 @@
     "SVN": 3,
     "SWED": 15,
     "SWTZ": 7,
-    "TBD": 275,
+    "TBD": 274,
     "THAI": 11,
     "TMMC": 1,
     "TURK": 45,
@@ -140,16 +140,16 @@
     "UK": 760,
     "UKR": 7,
     "URY": 1,
-    "US": 18897,
+    "US": 18898,
     "USBZ": 1,
     "VENZ": 3,
     "VTNM": 3
   },
   "source_counts": {
-    "catalog_metadata": 71666,
-    "metadata_only_added": 18729,
-    "decayed_metadata_skipped": 35860,
-    "with_history": 17077,
-    "without_history": 18729
+    "catalog_metadata": 71673,
+    "metadata_only_added": 18736,
+    "decayed_metadata_skipped": 35864,
+    "with_history": 17073,
+    "without_history": 18736
   }
 }
