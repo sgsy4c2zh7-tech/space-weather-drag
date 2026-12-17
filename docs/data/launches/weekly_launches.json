@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-17T12:04:28.129500Z",
+  "updated_at": "2026-12-17T18:53:56.392840Z",
   "source": "Launch Library 2 / The Space Devs",
-  "source_url": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=100&net__gte=2026-12-17T12%3A04%3A28.129500Z&net__lte=2026-12-31T12%3A04%3A28.129500Z&ordering=net",
+  "source_url": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=100&net__gte=2026-12-17T18%3A53%3A56.392840Z&net__lte=2026-12-31T18%3A53%3A56.392840Z&ordering=net",
   "window_days": 14,
-  "window_start": "2026-12-17T12:04:28.129500Z",
-  "window_end": "2026-12-31T12:04:28.129500Z",
+  "window_start": "2026-12-17T18:53:56.392840Z",
+  "window_end": "2026-12-31T18:53:56.392840Z",
   "count": 22,
   "launches": [
     {
@@ -70,8 +70,8 @@
     {
       "id": "b6d8c3ba-e676-4366-b3fe-5769486a91ce",
       "name": "Long March 8A | SatNet LEO Group TBD?",
-      "net": "2026-12-20T23:00:00Z",
-      "status": "To Be Confirmed",
+      "net": "2026-12-21T00:40:00Z",
+      "status": "Go for Launch",
       "country_group": "CHN",
       "provider": "China Aerospace Science and Technology Corporation",
       "mission": "SatNet LEO Group TBD?",
@@ -113,21 +113,6 @@
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png"
     },
     {
-      "id": "c5783e2b-d458-4b99-9936-4043c236190b",
-      "name": "Falcon 9 Block 5 | SDA Tranche 1 Transport Layer F",
-      "net": "2026-12-31T00:00:00Z",
-      "status": "To Be Determined",
-      "country_group": "US",
-      "provider": "SpaceX",
-      "mission": "SDA Tranche 1 Transport Layer F",
-      "mission_type": "Government/Top Secret",
-      "pad": "Space Launch Complex 4E",
-      "location": "Vandenberg SFB, CA, USA",
-      "location_country_code": "USA",
-      "url": "https://ll.thespacedevs.com/2.2.0/launch/c5783e2b-d458-4b99-9936-4043c236190b/",
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg"
-    },
-    {
       "id": "a8d8d683-3ab0-40ab-beb0-e66bb55afd91",
       "name": "Nebula-1 | Demo Flight",
       "net": "2026-12-31T00:00:00Z",
@@ -141,6 +126,21 @@
       "location_country_code": "CHN",
       "url": "https://ll.thespacedevs.com/2.2.0/launch/a8d8d683-3ab0-40ab-beb0-e66bb55afd91/",
       "image": null
+    },
+    {
+      "id": "c5783e2b-d458-4b99-9936-4043c236190b",
+      "name": "Falcon 9 Block 5 | SDA Tranche 1 Transport Layer F",
+      "net": "2026-12-31T00:00:00Z",
+      "status": "To Be Determined",
+      "country_group": "US",
+      "provider": "SpaceX",
+      "mission": "SDA Tranche 1 Transport Layer F",
+      "mission_type": "Government/Top Secret",
+      "pad": "Space Launch Complex 4E",
+      "location": "Vandenberg SFB, CA, USA",
+      "location_country_code": "USA",
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/c5783e2b-d458-4b99-9936-4043c236190b/",
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg"
     },
     {
       "id": "8d2a11e2-51e3-4841-a616-d41589373025",
