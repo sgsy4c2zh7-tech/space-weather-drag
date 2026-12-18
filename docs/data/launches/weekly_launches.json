@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-17T18:53:56.392840Z",
+  "updated_at": "2026-12-18T01:11:24.485455Z",
   "source": "Launch Library 2 / The Space Devs",
-  "source_url": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=100&net__gte=2026-12-17T18%3A53%3A56.392840Z&net__lte=2026-12-31T18%3A53%3A56.392840Z&ordering=net",
+  "source_url": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=100&net__gte=2026-12-18T01%3A11%3A24.485455Z&net__lte=2027-01-01T01%3A11%3A24.485455Z&ordering=net",
   "window_days": 14,
-  "window_start": "2026-12-17T18:53:56.392840Z",
-  "window_end": "2026-12-31T18:53:56.392840Z",
+  "window_start": "2026-12-18T01:11:24.485455Z",
+  "window_end": "2027-01-01T01:11:24.485455Z",
   "count": 22,
   "launches": [
     {
@@ -40,7 +40,7 @@
     {
       "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
       "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-      "net": "2026-12-19T16:35:00Z",
+      "net": "2026-12-20T20:45:00Z",
       "status": "Go for Launch",
       "country_group": "US",
       "provider": "SpaceX",
@@ -86,7 +86,7 @@
       "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
       "name": "Electron | LOXSAT 1",
       "net": "2026-12-21T01:45:00Z",
-      "status": "To Be Confirmed",
+      "status": "Go for Launch",
       "country_group": "US",
       "provider": "Rocket Lab",
       "mission": "LOXSAT 1",
@@ -96,6 +96,21 @@
       "location_country_code": "NZL",
       "url": "https://ll.thespacedevs.com/2.2.0/launch/599ba2df-7483-4b2f-a083-2b5ddc06e069/",
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg"
+    },
+    {
+      "id": "ee7f3050-0123-4b3b-a7c7-514a9745f8fb",
+      "name": "Kuaizhou 11 | Unknown Payload",
+      "net": "2026-12-21T18:35:00Z",
+      "status": "Go for Launch",
+      "country_group": "CHN",
+      "provider": "ExPace",
+      "mission": "Unknown Payload",
+      "mission_type": "Unknown",
+      "pad": "Launch Area 95A",
+      "location": "Jiuquan Satellite Launch Center, People's Republic of China",
+      "location_country_code": "CHN",
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/ee7f3050-0123-4b3b-a7c7-514a9745f8fb/",
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/kuaizhou_11_lif_image_20240520155835.jpg"
     },
     {
       "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
@@ -113,19 +128,49 @@
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png"
     },
     {
-      "id": "a8d8d683-3ab0-40ab-beb0-e66bb55afd91",
-      "name": "Nebula-1 | Demo Flight",
-      "net": "2026-12-31T00:00:00Z",
-      "status": "To Be Determined",
-      "country_group": "US",
-      "provider": "Deep Blue Aerospace",
-      "mission": "Demo Flight",
-      "mission_type": "Test Flight",
-      "pad": "Land Launch Pad 1",
-      "location": "Haiyang Oriental Spaceport",
+      "id": "113d7d42-1e9d-4431-87a7-ccdf61580f4e",
+      "name": "Long March 2C | Unknown Payload",
+      "net": "2026-12-24T14:25:00Z",
+      "status": "Go for Launch",
+      "country_group": "CHN",
+      "provider": "China Aerospace Science and Technology Corporation",
+      "mission": "Unknown Payload",
+      "mission_type": "Unknown",
+      "pad": "Launch Complex 3 (LC-3/LA-1)",
+      "location": "Xichang Satellite Launch Center, People's Republic of China",
       "location_country_code": "CHN",
-      "url": "https://ll.thespacedevs.com/2.2.0/launch/a8d8d683-3ab0-40ab-beb0-e66bb55afd91/",
-      "image": null
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/113d7d42-1e9d-4431-87a7-ccdf61580f4e/",
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_2_image_20230803100234.jpeg"
+    },
+    {
+      "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
+      "name": "Long March 4B | Unknown Payload",
+      "net": "2026-12-26T10:00:00Z",
+      "status": "To Be Confirmed",
+      "country_group": "CHN",
+      "provider": "China Aerospace Science and Technology Corporation",
+      "mission": "Unknown Payload",
+      "mission_type": "Unknown",
+      "pad": "Launch Area 94 (SLS-2 / 603)",
+      "location": "Jiuquan Satellite Launch Center, People's Republic of China",
+      "location_country_code": "CHN",
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/517a5db1-26e7-499c-9b1b-67a81d88e7bd/",
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_4b_l_image_20251209044050.jpeg"
+    },
+    {
+      "id": "2827cda3-4066-4607-a3f5-2baac564cafd",
+      "name": "Long March 12 | SatNet LEO Group TBD?",
+      "net": "2026-12-28T20:00:00Z",
+      "status": "To Be Confirmed",
+      "country_group": "CHN",
+      "provider": "China Aerospace Science and Technology Corporation",
+      "mission": "SatNet LEO Group TBD?",
+      "mission_type": "Communications",
+      "pad": "Commercial LC-2",
+      "location": "Wenchang Space Launch Site, People's Republic of China",
+      "location_country_code": "CHN",
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/2827cda3-4066-4607-a3f5-2baac564cafd/",
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cz-12_on_its_la_image_20241128132937.jpg"
     },
     {
       "id": "c5783e2b-d458-4b99-9936-4043c236190b",
@@ -143,21 +188,6 @@
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg"
     },
     {
-      "id": "8d2a11e2-51e3-4841-a616-d41589373025",
-      "name": "Long March 10A | Demo Flight",
-      "net": "2026-12-31T00:00:00Z",
-      "status": "To Be Determined",
-      "country_group": "CHN",
-      "provider": "China Aerospace Science and Technology Corporation",
-      "mission": "Demo Flight",
-      "mission_type": "Test Flight",
-      "pad": "301",
-      "location": "Wenchang Space Launch Site, People's Republic of China",
-      "location_country_code": "CHN",
-      "url": "https://ll.thespacedevs.com/2.2.0/launch/8d2a11e2-51e3-4841-a616-d41589373025/",
-      "image": null
-    },
-    {
       "id": "a9ee8337-127d-4f17-9e3a-a07999f80099",
       "name": "Falcon 9 Block 5 | SDA Tranche 1 Tracking Layer D",
       "net": "2026-12-31T00:00:00Z",
@@ -171,21 +201,6 @@
       "location_country_code": "USA",
       "url": "https://ll.thespacedevs.com/2.2.0/launch/a9ee8337-127d-4f17-9e3a-a07999f80099/",
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg"
-    },
-    {
-      "id": "84f8dd64-8146-45e1-b34c-7df662a59c65",
-      "name": "Hyperbola-3 | Demo Flight",
-      "net": "2026-12-31T00:00:00Z",
-      "status": "To Be Determined",
-      "country_group": "CHN",
-      "provider": "i-Space",
-      "mission": "Demo Flight",
-      "mission_type": "Test Flight",
-      "pad": "Commercial LC-2",
-      "location": "Wenchang Space Launch Site, People's Republic of China",
-      "location_country_code": "CHN",
-      "url": "https://ll.thespacedevs.com/2.2.0/launch/84f8dd64-8146-45e1-b34c-7df662a59c65/",
-      "image": null
     },
     {
       "id": "dca8749f-1552-485a-8061-f1ad79055b8d",
@@ -246,21 +261,6 @@
       "location_country_code": "NZL",
       "url": "https://ll.thespacedevs.com/2.2.0/launch/5aa3575e-f3ff-48ec-969f-e7e4c669f866/",
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg"
-    },
-    {
-      "id": "4ca86de3-2ff8-4fd3-a22c-35b7fc618610",
-      "name": "Gravity-2 | Demo Flight",
-      "net": "2026-12-31T00:00:00Z",
-      "status": "To Be Determined",
-      "country_group": "CHN",
-      "provider": "Orienspace Technology",
-      "mission": "Demo Flight",
-      "mission_type": "Test Flight",
-      "pad": "Unknown launch location",
-      "location": "Haiyang Oriental Spaceport",
-      "location_country_code": "CHN",
-      "url": "https://ll.thespacedevs.com/2.2.0/launch/4ca86de3-2ff8-4fd3-a22c-35b7fc618610/",
-      "image": null
     },
     {
       "id": "4541ce85-0e38-42ac-a9a0-20474bb5f2cd",
