@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T18:36:07Z",
+  "updated_at": "2026-12-19T00:59:20Z",
   "include_decayed_objects": false,
   "pretty_json": false,
   "datasets": {
@@ -17,16 +17,16 @@
     "other": {
       "label": "Other Objects",
       "file": "satellite_index_other.json",
-      "count": 15807
+      "count": 15806
     },
     "all": {
       "label": "ALL",
       "file": "satellite_index_full.json",
-      "count": 35801
+      "count": 35800
     }
   },
   "counts_by_object_type": {
-    "DEBRIS": 12527,
+    "DEBRIS": 12526,
     "PAYLOAD": 20689,
     "ROCKET BODY": 2444,
     "UNKNOWN": 141
@@ -35,7 +35,7 @@
     "GEO": 1873,
     "GTO": 37,
     "HEO": 110,
-    "LEO": 29671,
+    "LEO": 29670,
     "MEO": 3494,
     "UNKNOWN": 616
   },
@@ -140,16 +140,16 @@
     "UK": 760,
     "UKR": 7,
     "URY": 1,
-    "US": 18895,
+    "US": 18894,
     "USBZ": 1,
     "VENZ": 3,
     "VTNM": 3
   },
   "source_counts": {
     "catalog_metadata": 71673,
-    "metadata_only_added": 18729,
-    "decayed_metadata_skipped": 35872,
+    "metadata_only_added": 18728,
+    "decayed_metadata_skipped": 35873,
     "with_history": 17072,
-    "without_history": 18729
+    "without_history": 18728
   }
 }
