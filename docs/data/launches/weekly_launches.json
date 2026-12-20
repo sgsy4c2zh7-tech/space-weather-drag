@@ -1,31 +1,16 @@
 {
-  "updated_at": "2026-12-20T11:11:10.891772Z",
+  "updated_at": "2026-12-20T18:12:32.760858Z",
   "source": "Launch Library 2 / The Space Devs",
-  "source_url": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=100&net__gte=2026-12-20T11%3A11%3A10.891772Z&net__lte=2027-01-03T11%3A11%3A10.891772Z&ordering=net",
+  "source_url": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=100&net__gte=2026-12-20T18%3A12%3A32.760858Z&net__lte=2027-01-03T18%3A12%3A32.760858Z&ordering=net",
   "window_days": 14,
-  "window_start": "2026-12-20T11:11:10.891772Z",
-  "window_end": "2027-01-03T11:11:10.891772Z",
+  "window_start": "2026-12-20T18:12:32.760858Z",
+  "window_end": "2027-01-03T18:12:32.760858Z",
   "count": 14,
   "launches": [
     {
-      "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
-      "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-      "net": "2026-12-20T20:59:29Z",
-      "status": "Go for Launch",
-      "country_group": "US",
-      "provider": "SpaceX",
-      "mission": "Starlink Group 15-21",
-      "mission_type": "Communications",
-      "pad": "Space Launch Complex 4E",
-      "location": "Vandenberg SFB, CA, USA",
-      "location_country_code": "USA",
-      "url": "https://ll.thespacedevs.com/2.2.0/launch/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/",
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png"
-    },
-    {
       "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
       "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
-      "net": "2026-12-20T21:00:00Z",
+      "net": "2026-12-20T21:01:29Z",
       "status": "Go for Launch",
       "country_group": "US",
       "provider": "SpaceX",
@@ -83,18 +68,18 @@
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg"
     },
     {
-      "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
-      "name": "Falcon 9 Block 5 | Starlink Group 15-19",
+      "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
+      "name": "Falcon 9 Block 5 | Starlink Group 15-21",
       "net": "2026-12-23T20:02:00Z",
       "status": "Go for Launch",
       "country_group": "US",
       "provider": "SpaceX",
-      "mission": "Starlink Group 15-19",
+      "mission": "Starlink Group 15-21",
       "mission_type": "Communications",
       "pad": "Space Launch Complex 4E",
       "location": "Vandenberg SFB, CA, USA",
       "location_country_code": "USA",
-      "url": "https://ll.thespacedevs.com/2.2.0/launch/935c53f8-218c-425f-9644-6d083e9aa2fc/",
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/",
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png"
     },
     {
@@ -171,6 +156,21 @@
       "location_country_code": "CHN",
       "url": "https://ll.thespacedevs.com/2.2.0/launch/2827cda3-4066-4607-a3f5-2baac564cafd/",
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cz-12_on_its_la_image_20241128132937.jpg"
+    },
+    {
+      "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
+      "name": "Falcon 9 Block 5 | Starlink Group 15-19",
+      "net": "2026-12-30T18:21:00Z",
+      "status": "Go for Launch",
+      "country_group": "US",
+      "provider": "SpaceX",
+      "mission": "Starlink Group 15-19",
+      "mission_type": "Communications",
+      "pad": "Space Launch Complex 4E",
+      "location": "Vandenberg SFB, CA, USA",
+      "location_country_code": "USA",
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/935c53f8-218c-425f-9644-6d083e9aa2fc/",
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png"
     },
     {
       "id": "dc570565-4dcf-4ab9-8174-bf88efef477f",
