@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-20T00:22:32.064815Z",
+  "updated_at": "2026-12-20T11:11:10.891772Z",
   "source": "Launch Library 2 / The Space Devs",
-  "source_url": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=100&net__gte=2026-12-20T00%3A22%3A32.064815Z&net__lte=2027-01-03T00%3A22%3A32.064815Z&ordering=net",
+  "source_url": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=100&net__gte=2026-12-20T11%3A11%3A10.891772Z&net__lte=2027-01-03T11%3A11%3A10.891772Z&ordering=net",
   "window_days": 14,
-  "window_start": "2026-12-20T00:22:32.064815Z",
-  "window_end": "2027-01-03T00:22:32.064815Z",
-  "count": 13,
+  "window_start": "2026-12-20T11:11:10.891772Z",
+  "window_end": "2027-01-03T11:11:10.891772Z",
+  "count": 14,
   "launches": [
     {
       "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
       "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-      "net": "2026-12-20T20:45:00Z",
+      "net": "2026-12-20T20:59:29Z",
       "status": "Go for Launch",
       "country_group": "US",
       "provider": "SpaceX",
@@ -201,6 +201,21 @@
       "location_country_code": "NZL",
       "url": "https://ll.thespacedevs.com/2.2.0/launch/5aa3575e-f3ff-48ec-969f-e7e4c669f866/",
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg"
+    },
+    {
+      "id": "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49",
+      "name": "Falcon 9 Block 5 | NROL-195",
+      "net": "2027-01-03T08:50:00Z",
+      "status": "To Be Confirmed",
+      "country_group": "US",
+      "provider": "SpaceX",
+      "mission": "NROL-195",
+      "mission_type": "Government/Top Secret",
+      "pad": "Space Launch Complex 4E",
+      "location": "Vandenberg SFB, CA, USA",
+      "location_country_code": "USA",
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49/",
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_20241024165956.jpg"
     }
   ]
 }
