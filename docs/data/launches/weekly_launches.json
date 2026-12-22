@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-21T22:04:19.763419Z",
+  "updated_at": "2026-12-22T13:15:47.170852Z",
   "source": "Launch Library 2 / The Space Devs",
-  "source_url": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=100&net__gte=2026-12-21T22%3A04%3A19.763419Z&net__lte=2027-01-04T22%3A04%3A19.763419Z&ordering=net",
+  "source_url": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=100&net__gte=2026-12-22T13%3A15%3A47.170852Z&net__lte=2027-01-05T13%3A15%3A47.170852Z&ordering=net",
   "window_days": 14,
-  "window_start": "2026-12-21T22:04:19.763419Z",
-  "window_end": "2027-01-04T22:04:19.763419Z",
+  "window_start": "2026-12-22T13:15:47.170852Z",
+  "window_end": "2027-01-05T13:15:47.170852Z",
   "count": 11,
   "launches": [
     {
@@ -53,6 +53,21 @@
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_2_image_20230803100234.jpeg"
     },
     {
+      "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
+      "name": "Electron | BlackSky Gen-3 7",
+      "net": "2026-12-26T05:15:00Z",
+      "status": "To Be Confirmed",
+      "country_group": "US",
+      "provider": "Rocket Lab",
+      "mission": "BlackSky Gen-3 7",
+      "mission_type": "Earth Science",
+      "pad": "Unknown Pad",
+      "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+      "location_country_code": "NZL",
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/5aa3575e-f3ff-48ec-969f-e7e4c669f866/",
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg"
+    },
+    {
       "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
       "name": "Long March 4B | Unknown Payload",
       "net": "2026-12-26T11:40:00Z",
@@ -69,14 +84,14 @@
     },
     {
       "id": "fa12ae06-9a43-447b-836b-977e5a3fdc97",
-      "name": "Smart Dragon 3 | Unknown Payload",
-      "net": "2026-12-27T00:00:00Z",
-      "status": "To Be Confirmed",
+      "name": "Smart Dragon 3 | Geely Constellation Group 07?",
+      "net": "2026-12-27T00:50:00Z",
+      "status": "Go for Launch",
       "country_group": "CHN",
       "provider": "China Rocket Co. Ltd.",
-      "mission": "Unknown Payload",
-      "mission_type": "Unknown",
-      "pad": "Rizhao offshore launch location",
+      "mission": "Geely Constellation Group 07?",
+      "mission_type": "Communications",
+      "pad": "Haiyang offshore launch location",
       "location": "Haiyang Oriental Spaceport",
       "location_country_code": "CHN",
       "url": "https://ll.thespacedevs.com/2.2.0/launch/fa12ae06-9a43-447b-836b-977e5a3fdc97/",
@@ -141,21 +156,6 @@
       "location_country_code": "CHN",
       "url": "https://ll.thespacedevs.com/2.2.0/launch/dc570565-4dcf-4ab9-8174-bf88efef477f/",
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/long_march_12a__image_20251224005749.jpg"
-    },
-    {
-      "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
-      "name": "Electron | BlackSky Gen-3 7",
-      "net": "2026-12-31T00:00:00Z",
-      "status": "To Be Determined",
-      "country_group": "US",
-      "provider": "Rocket Lab",
-      "mission": "BlackSky Gen-3 7",
-      "mission_type": "Earth Science",
-      "pad": "Unknown Pad",
-      "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-      "location_country_code": "NZL",
-      "url": "https://ll.thespacedevs.com/2.2.0/launch/5aa3575e-f3ff-48ec-969f-e7e4c669f866/",
-      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg"
     },
     {
       "id": "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49",
