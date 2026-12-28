@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-27T18:47:53.365388Z",
+  "updated_at": "2026-12-28T01:32:23.483801Z",
   "source": "Launch Library 2 / The Space Devs",
-  "source_url": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=100&net__gte=2026-12-27T18%3A47%3A53.365388Z&net__lte=2027-01-10T18%3A47%3A53.365388Z&ordering=net",
+  "source_url": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=100&net__gte=2026-12-28T01%3A32%3A23.483801Z&net__lte=2027-01-11T01%3A32%3A23.483801Z&ordering=net",
   "window_days": 14,
-  "window_start": "2026-12-27T18:47:53.365388Z",
-  "window_end": "2027-01-10T18:47:53.365388Z",
-  "count": 2,
+  "window_start": "2026-12-28T01:32:23.483801Z",
+  "window_end": "2027-01-11T01:32:23.483801Z",
+  "count": 3,
   "launches": [
     {
       "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
@@ -36,6 +36,21 @@
       "location_country_code": "USA",
       "url": "https://ll.thespacedevs.com/2.2.0/launch/935c53f8-218c-425f-9644-6d083e9aa2fc/",
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png"
+    },
+    {
+      "id": "21561fba-dc41-41b3-9d18-e13339fc3396",
+      "name": "H3-30 | IGS Optical Time Diversification 1",
+      "net": "2027-01-10T23:00:00Z",
+      "status": "Go for Launch",
+      "country_group": "JPN",
+      "provider": "Mitsubishi Heavy Industries",
+      "mission": "IGS Optical Time Diversification 1",
+      "mission_type": "Government/Top Secret",
+      "pad": "Yoshinobu Launch Complex LP-2",
+      "location": "Tanegashima Space Center, Japan",
+      "location_country_code": "JPN",
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/21561fba-dc41-41b3-9d18-e13339fc3396/?format=json",
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/h3-30_f6_liftof_image_20261120032629.jpg"
     }
   ]
 }

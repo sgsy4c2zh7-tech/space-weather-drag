@@ -1,45 +1,43 @@
 {
-  "updated_at": "2026-12-27T18:50:36Z",
+  "updated_at": "2026-12-28T01:35:20Z",
   "include_decayed_objects": false,
   "pretty_json": false,
   "datasets": {
     "geo_payload": {
       "label": "GEO Payload",
       "file": "satellite_index_geo_payload.json",
-      "count": 1412
+      "count": 1413
     },
     "payload": {
       "label": "Non-GEO Payload",
       "file": "satellite_index_payload.json",
       "alias_file": "satellite_index_non_geo_payload.json",
-      "count": 18632
+      "count": 18631
     },
     "other": {
       "label": "Other Objects",
       "file": "satellite_index_other.json",
-      "count": 15814
+      "count": 15825
     },
     "all": {
       "label": "ALL",
       "file": "satellite_index_full.json",
-      "count": 35858
+      "count": 35869
     }
   },
   "counts_by_object_type": {
     "DEBRIS": 12521,
-    "PAY": 6,
-    "PAYLOAD": 20726,
-    "ROCKET BODY": 2445,
-    "UNK": 2,
-    "UNKNOWN": 158
+    "PAYLOAD": 20734,
+    "ROCKET BODY": 2444,
+    "UNKNOWN": 170
   },
   "counts_by_orbit_class": {
-    "GEO": 1873,
+    "GEO": 1874,
     "GTO": 37,
     "HEO": 110,
-    "LEO": 29726,
+    "LEO": 29737,
     "MEO": 3496,
-    "UNKNOWN": 616
+    "UNKNOWN": 615
   },
   "counts_by_country": {
     "AB": 15,
@@ -62,7 +60,7 @@
     "CA": 83,
     "CHBZ": 11,
     "CHLE": 4,
-    "CHN": 6292,
+    "CHN": 6304,
     "COL": 1,
     "CZCH": 3,
     "CZE": 4,
@@ -118,7 +116,7 @@
     "RASC": 2,
     "ROM": 1,
     "RP": 2,
-    "RUS": 6606,
+    "RUS": 6605,
     "RWA": 7,
     "SAFR": 3,
     "SAUD": 16,
@@ -148,10 +146,10 @@
     "VTNM": 3
   },
   "source_counts": {
-    "catalog_metadata": 71768,
-    "metadata_only_added": 18765,
-    "decayed_metadata_skipped": 35910,
-    "with_history": 17093,
-    "without_history": 18765
+    "catalog_metadata": 71780,
+    "metadata_only_added": 18775,
+    "decayed_metadata_skipped": 35911,
+    "with_history": 17094,
+    "without_history": 18775
   }
 }
