@@ -1,16 +1,31 @@
 {
-  "updated_at": "2026-12-30T13:20:05.927014Z",
+  "updated_at": "2026-12-30T20:42:41.012457Z",
   "source": "Launch Library 2 / The Space Devs",
-  "source_url": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=100&net__gte=2026-12-30T13%3A20%3A05.927014Z&net__lte=2027-01-13T13%3A20%3A05.927014Z&ordering=net",
+  "source_url": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=100&net__gte=2026-12-30T20%3A42%3A41.012457Z&net__lte=2027-01-13T20%3A42%3A41.012457Z&ordering=net",
   "window_days": 14,
-  "window_start": "2026-12-30T13:20:05.927014Z",
-  "window_end": "2027-01-13T13:20:05.927014Z",
-  "count": 3,
+  "window_start": "2026-12-30T20:42:41.012457Z",
+  "window_end": "2027-01-13T20:42:41.012457Z",
+  "count": 5,
   "launches": [
+    {
+      "id": "c277ebf9-3ce3-49d6-b212-2f350a2b89ee",
+      "name": "Falcon 9 Block 5 | Amazon Leo (LF-05)",
+      "net": "2027-01-07T23:49:00Z",
+      "status": "To Be Confirmed",
+      "country_group": "US",
+      "provider": "SpaceX",
+      "mission": "Amazon Leo (LF-05)",
+      "mission_type": "Communications",
+      "pad": "Space Launch Complex 40",
+      "location": "Cape Canaveral SFS, FL, USA",
+      "location_country_code": "USA",
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/c277ebf9-3ce3-49d6-b212-2f350a2b89ee/",
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg"
+    },
     {
       "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
       "name": "Falcon 9 Block 5 | USSF-494",
-      "net": "2027-01-04T00:11:00Z",
+      "net": "2027-01-08T23:02:00Z",
       "status": "Go for Launch",
       "country_group": "US",
       "provider": "SpaceX",
@@ -19,7 +34,22 @@
       "pad": "Space Launch Complex 4E",
       "location": "Vandenberg SFB, CA, USA",
       "location_country_code": "USA",
-      "url": "https://ll.thespacedevs.com/2.2.0/launch/0825dab9-0f0f-4855-818e-3e88038d5799/",
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/0825dab9-0f0f-4855-818e-3e88038d5799/?format=json",
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg"
+    },
+    {
+      "id": "5ec63207-4b41-4a8c-ad8b-1d8f1d9031fb",
+      "name": "Falcon 9 Block 5 | USSF-xxx (\"R-10\")",
+      "net": "2027-01-10T02:45:00Z",
+      "status": "To Be Confirmed",
+      "country_group": "US",
+      "provider": "SpaceX",
+      "mission": "USSF-xxx (\"R-10\")",
+      "mission_type": "Government/Top Secret",
+      "pad": "Space Launch Complex 4E",
+      "location": "Vandenberg SFB, CA, USA",
+      "location_country_code": "USA",
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/5ec63207-4b41-4a8c-ad8b-1d8f1d9031fb/?format=json",
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg"
     },
     {
@@ -49,7 +79,7 @@
       "pad": "Space Launch Complex 4E",
       "location": "Vandenberg SFB, CA, USA",
       "location_country_code": "USA",
-      "url": "https://ll.thespacedevs.com/2.2.0/launch/cde8d0ac-6b26-4da7-8c96-58666b0ab26d/",
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/cde8d0ac-6b26-4da7-8c96-58666b0ab26d/?format=json",
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_20241024165956.jpg"
     }
   ]
