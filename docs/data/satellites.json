@@ -18549,15 +18549,6 @@
     "decay_date": null
   },
   {
-    "norad_id": 48557,
-    "name": "STARLINK-2155",
-    "country_code": "US",
-    "object_type": "PAY",
-    "launch_site": "AFETR",
-    "launch_date": "2021-05-15",
-    "decay_date": null
-  },
-  {
     "norad_id": 48558,
     "name": "STARLINK-2166",
     "country_code": "US",
@@ -28350,15 +28341,6 @@
     "decay_date": null
   },
   {
-    "norad_id": 52609,
-    "name": "STARLINK-3997",
-    "country_code": "US",
-    "object_type": "PAY",
-    "launch_site": "AFETR",
-    "launch_date": "2022-05-14",
-    "decay_date": null
-  },
-  {
     "norad_id": 52610,
     "name": "STARLINK-3998",
     "country_code": "US",
@@ -28568,15 +28550,6 @@
   {
     "norad_id": 52637,
     "name": "STARLINK-3961",
-    "country_code": "US",
-    "object_type": "PAY",
-    "launch_site": "AFETR",
-    "launch_date": "2022-05-14",
-    "decay_date": null
-  },
-  {
-    "norad_id": 52638,
-    "name": "STARLINK-3941",
     "country_code": "US",
     "object_type": "PAY",
     "launch_site": "AFETR",
@@ -30213,15 +30186,6 @@
     "decay_date": null
   },
   {
-    "norad_id": 53031,
-    "name": "STARLINK-4137",
-    "country_code": "US",
-    "object_type": "PAY",
-    "launch_site": "AFETR",
-    "launch_date": "2022-07-07",
-    "decay_date": null
-  },
-  {
     "norad_id": 53032,
     "name": "STARLINK-4115",
     "country_code": "US",
@@ -31068,15 +31032,6 @@
     "decay_date": null
   },
   {
-    "norad_id": 53183,
-    "name": "STARLINK-4268",
-    "country_code": "US",
-    "object_type": "PAY",
-    "launch_site": "AFETR",
-    "launch_date": "2022-07-17",
-    "decay_date": null
-  },
-  {
     "norad_id": 53184,
     "name": "STARLINK-4257",
     "country_code": "US",
@@ -31187,15 +31142,6 @@
   {
     "norad_id": 53203,
     "name": "STARLINK-4409",
-    "country_code": "US",
-    "object_type": "PAY",
-    "launch_site": "AFWTR",
-    "launch_date": "2022-07-22",
-    "decay_date": null
-  },
-  {
-    "norad_id": 53204,
-    "name": "STARLINK-4410",
     "country_code": "US",
     "object_type": "PAY",
     "launch_site": "AFWTR",
@@ -68652,15 +68598,6 @@
     "decay_date": null
   },
   {
-    "norad_id": 60138,
-    "name": "STARLINK-32025",
-    "country_code": "US",
-    "object_type": "PAY",
-    "launch_site": "AFETR",
-    "launch_date": "2024-06-27",
-    "decay_date": null
-  },
-  {
     "norad_id": 60140,
     "name": "STARLINK-31694",
     "country_code": "US",
@@ -69752,15 +69689,6 @@
   {
     "norad_id": 60332,
     "name": "STARLINK-32171",
-    "country_code": "US",
-    "object_type": "PAY",
-    "launch_site": "AFETR",
-    "launch_date": "2024-08-02",
-    "decay_date": null
-  },
-  {
-    "norad_id": 60333,
-    "name": "STARLINK-32133",
     "country_code": "US",
     "object_type": "PAY",
     "launch_site": "AFETR",
@@ -77942,15 +77870,6 @@
   {
     "norad_id": 62153,
     "name": "STARLINK-32639",
-    "country_code": "US",
-    "object_type": "PAY",
-    "launch_site": "AFETR",
-    "launch_date": "2024-11-30",
-    "decay_date": null
-  },
-  {
-    "norad_id": 62154,
-    "name": "STARLINK-32625",
     "country_code": "US",
     "object_type": "PAY",
     "launch_site": "AFETR",
@@ -151462,7 +151381,7 @@
   },
   {
     "norad_id": 101557,
-    "name": "HAIDIAN-1",
+    "name": "HAIDIAN-1 (DEAR-6)",
     "country_code": "PRC",
     "object_type": "PAY",
     "launch_site": "JSC",
@@ -153231,6 +153150,15 @@
     "object_type": "PAY",
     "launch_site": "FRGUI",
     "launch_date": "2026-12-28",
+    "decay_date": null
+  },
+  {
+    "norad_id": 101847,
+    "name": "DEAR-11",
+    "country_code": "PRC",
+    "object_type": "PAY",
+    "launch_site": "JSC",
+    "launch_date": "2026-12-02",
     "decay_date": null
   }
 ]
