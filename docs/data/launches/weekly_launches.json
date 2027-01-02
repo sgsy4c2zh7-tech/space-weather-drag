@@ -1,11 +1,11 @@
 {
-  "updated_at": "2027-01-02T12:44:50.352824Z",
+  "updated_at": "2027-01-02T19:27:17.190255Z",
   "source": "Launch Library 2 / The Space Devs",
-  "source_url": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=100&net__gte=2027-01-02T12%3A44%3A50.352824Z&net__lte=2027-01-16T12%3A44%3A50.352824Z&ordering=net",
+  "source_url": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=100&net__gte=2027-01-02T19%3A27%3A17.190255Z&net__lte=2027-01-16T19%3A27%3A17.190255Z&ordering=net",
   "window_days": 14,
-  "window_start": "2027-01-02T12:44:50.352824Z",
-  "window_end": "2027-01-16T12:44:50.352824Z",
-  "count": 5,
+  "window_start": "2027-01-02T19:27:17.190255Z",
+  "window_end": "2027-01-16T19:27:17.190255Z",
+  "count": 6,
   "launches": [
     {
       "id": "c277ebf9-3ce3-49d6-b212-2f350a2b89ee",
@@ -81,6 +81,21 @@
       "location_country_code": "USA",
       "url": "https://ll.thespacedevs.com/2.2.0/launch/cde8d0ac-6b26-4da7-8c96-58666b0ab26d/",
       "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_20241024165956.jpg"
+    },
+    {
+      "id": "2827cda3-4066-4607-a3f5-2baac564cafd",
+      "name": "Long March 12 | SatNet LEO Group TBD?",
+      "net": "2027-01-16T14:00:00Z",
+      "status": "To Be Confirmed",
+      "country_group": "CHN",
+      "provider": "China Aerospace Science and Technology Corporation",
+      "mission": "SatNet LEO Group TBD?",
+      "mission_type": "Communications",
+      "pad": "Commercial LC-2",
+      "location": "Wenchang Space Launch Site, People's Republic of China",
+      "location_country_code": "CHN",
+      "url": "https://ll.thespacedevs.com/2.2.0/launch/2827cda3-4066-4607-a3f5-2baac564cafd/",
+      "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cz-12_on_its_la_image_20241128132937.jpg"
     }
   ]
 }
